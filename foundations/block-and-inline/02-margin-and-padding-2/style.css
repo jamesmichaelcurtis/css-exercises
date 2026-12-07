@@ -10,11 +10,21 @@ body {
 }
 
 .title,
-.content,
-.button-container {
+.content {
+  font-size: 16px;
   background: dodgerblue;
+  margin: 8px;
+}
+
+.button-container {
+  font-size: 16px;
+  background: dodgerblue;
+  margin: 8px;
+  text-align: center;
 }
 
 button {
   background: white;
+  display: block;
+  margin: 2px auto;
 }
