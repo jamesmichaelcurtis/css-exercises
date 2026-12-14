@@ -8,6 +8,26 @@ body {
   font-family: Besley, serif;
 }
 
+.box{
+  display: flex;
+  padding: 5px;
+}
+
+.containerLeft {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex: 1;
+}
+
+.containerRight {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  align-items: center;
+  flex: 1;
+}
+
 .header {
   background: white;
   border-bottom: 1px solid #ddd;
@@ -45,4 +65,6 @@ a {
 
 ul {
   list-style-type: none;
+  display: flex;
+  gap: 16px;
 }
